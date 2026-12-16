@@ -13,8 +13,8 @@ O **EduColab** é um plugin do tipo bloco para o Moodle que integra um Sistema d
   - [✏️ Personalização de Recomendações](#%EF%B8%8F-personalização-de-recomendações)
   - [🔧 Integração Técnica](#-integração-técnica)
 - [📦 Instalação via arquivo ZIP (upload manual)](#-instalação-via-arquivo-zip-upload-manual)
-- [🛠️ Instalação manual (diretório do servidor)](#️-instalação-manual-diretório-do-servidor)
-- [📚 Produções Relacionadas](#-produções-relacionadas)
+- [Como executar o SRE](#-como-executar-o-sre)
+- [�📚 Produções Relacionadas](#-produções-relacionadas)
 - [📄 Licença](#-licença)
 
 ---
@@ -49,7 +49,7 @@ O **EduColab** é um plugin do tipo bloco para o Moodle que integra um Sistema d
 
 ### 🔧 Integração Técnica
 - Desenvolvido em **PHP** como bloco do Moodle.
-- Comunicação com o SRE (implementado em **Python**) por meio de uma **API REST** escrita em **Node.js + Express**.
+- Comunicação com o SRE por meio de uma **API REST em FastAPI**, implementada em **Python**.
 
 ---
 
@@ -59,19 +59,17 @@ O **EduColab** é um plugin do tipo bloco para o Moodle que integra um Sistema d
 2. Envie o arquivo ZIP com o código do plugin. Você só será solicitado a preencher informações adicionais se o tipo de plugin não for detectado automaticamente.
 3. Verifique o relatório de validação do plugin e finalize a instalação.
 
-## 🛠️ Instalação manual (diretório do servidor)
+## 🚀 Como executar o SRE
 
-O plugin também pode ser instalado manualmente copiando o conteúdo deste diretório para:
+O SRE é implementado em **Python** e utiliza **FastAPI** como API REST, sem Node.js ou JavaScript no backend.
 
-    {seu/moodle/dirroot}/blocks/educolab
+Baixe o arquivo ZIP da versão publicada em **Releases** e execute:
 
-Depois disso, acesse o Moodle como administrador e vá até _Administração do site > Notificações_ para concluir a instalação.
-
-Alternativamente, você pode executar o seguinte comando no terminal:
-
-    $ php admin/cli/upgrade.php
-
-para concluir a instalação via linha de comando.
+```bash
+unzip educolab-linux-x86_64.zip
+cd educolab
+./educolab
+```
 
 ---
 
